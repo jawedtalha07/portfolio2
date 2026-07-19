@@ -1,0 +1,9 @@
+{
+  "name": "Talha Jawed Portfolio",
+  "short_name": "Talha Jawed",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070711",
+  "theme_color": "#070711",
+  "icons": []
+}
